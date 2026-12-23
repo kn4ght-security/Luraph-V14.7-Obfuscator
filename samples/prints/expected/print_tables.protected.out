@@ -1,0 +1,6 @@
+array:	4	10	40	10|20|30|40
+fields:	replica	14
+iter	1	x
+iter	2	y
+iter	3	z
+flags:	true	false	nil	1.5

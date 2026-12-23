@@ -1,0 +1,6 @@
+upper:	LURAPH V14.7 REPLICA
+slice:	Luraph	length:	20
+repeat:	abababab
+escape:	tab	end	quote="ok"
+match:	item	42
+gsub:	a#b#c#	3

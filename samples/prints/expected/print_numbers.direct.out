@@ -1,0 +1,6 @@
+sum:	42	product:	42	difference:	58
+row	1	1	0.5
+row	2	4	1
+row	3	9	1.5
+row	4	16	2
+large:	2147483648	negative:	-12345	fraction:	3.25
